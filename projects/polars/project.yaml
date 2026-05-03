@@ -1,0 +1,11 @@
+homepage: "https://docs.pola.rs/"
+language: rust
+primary_contact: "nyapic.abyosoftware@gmail.com"
+auto_ccs:
+  - "nyapic.abyosoftware@gmail.com"
+main_repo: "https://github.com/pola-rs/polars"
+sanitizers:
+  - address
+fuzzing_engines:
+  - libfuzzer
+file_github_issue: true
